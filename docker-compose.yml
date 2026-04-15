@@ -1,0 +1,9 @@
+version: '3'
+services:
+  notepad:
+    build: .
+    container_name: notepad-app
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app
